@@ -1,0 +1,53 @@
+1   Liste des objectifs qui doivent être réalisé pour le produit
+
+2   Il représente le métier et doit gérer la priorisation, et l’évolution du product backlog. 
+        Il doit se rendre disponible pour répondre aux questions de l’équipe Scrum.
+
+3   Description de ce que l'utilisateur veut et pourquoi
+
+4   Les items placés en tête de liste sont plus importants que ceux placés en fin de liste.
+
+5   Le Product Owner.
+
+6   Le Product Backlog contient tout ce qui devrait être réalisé alors que le Sprint Backlog
+        ne contient que ce qui sera fait durant un Sprint.
+
+7   30 jours ou 1 mois, mais une durée de 1 à 2 semaines est recommandée.
+
+8   Non. Avec Scrum les équipes tendent à fournir du logiciel potentiellement livrable à
+        chaque sprint.
+
+9   L’équipe de développement
+
+10  Le Scrum Master.
+
+11  Préparation avant sprint, on prépare tout les environnements de travail
+
+12  Lors du Daily Meeting, chacun dit où il en est par rapport à l’effort estimé pour la tâche.
+
+13  15 mn toutes les 24h
+
+14  Debout en cercle, dans l’espace de développement, sans PC ni téléphone.
+
+15  À chaque fois que quelque chose a changé ; potentiellement plusieurs fois par jour.
+
+16  Quand le timebox expire.
+
+17  Une démonstration en direct de l’incrément du logiciel potentiellement livrable.
+
+18  Lors du Sprint Planning Meeting.
+
+19  Quand le PO déclare qu’il correspond à la Definition of Done et à tous les Acceptance Criteria définis avec l’équipe.
+
+20  Réunion de fin voir ce qui fonctionne ou non, un petit bilan
+
+21  Pour chaque Sprint.
+
+22 Tableau en colonne avec les tâches à faire, à finir, et fini
+
+23  Jira : permet de gérer le Product Backlog, les Sprints et les tâches.
+    Trello : utilise des tableaux avec des colonnes (« À faire », « En cours », « Terminé ») pour suivre le travail.
+    Microsoft Teams : facilite les réunions et les échanges entre les membres de l'équipe.
+    Slack : permet de communiquer rapidement par messages.
+    Azure DevOps : aide à gérer les tâches, le code et le suivi du projet.
+    Figma : Pour la création et le partage de conceptions personnalisées.
